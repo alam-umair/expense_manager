@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Pocket Expense Manager",
+    "slug": "pocket-expense-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pocket.expensemanager"
+    },
+    "android": {
+      "package": "com.pocket.expensemanager"
+    }
+  }
+}
